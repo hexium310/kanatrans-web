@@ -20,10 +20,6 @@ jobs:
           submodules: true
       - name: Enable corepack
         run: corepack enable
-      - name: Set up rust-toolchain
-        uses: dtolnay/rust-toolchain@stable
-        with:
-          targets: wasm32-wasip1
       - name: Set up WASI SDK
         uses: $/.github/actions/set-up-wasi-sdk
         with:

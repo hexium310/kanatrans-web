@@ -8,14 +8,12 @@ workflows:
         - 'hexium310/workflows@master'
     '.github/workflows/cd.yml':
         - 'actions/checkout@v7.0.1'
-        - 'dtolnay/rust-toolchain@stable'
         - 'softprops/action-gh-release@v3.0.4'
         - 'swatinem/rust-cache@v2.9.3'
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
         - 'bytecodealliance/actions@v1.1.3'
-        - 'dtolnay/rust-toolchain@stable'
         - 'sksat/action-clippy@v1.1.1'
         - 'swatinem/rust-cache@v2.9.3'
 dependencies:
@@ -39,11 +37,6 @@ dependencies:
         commit: 'sha1-9152e710e9f7182e4c29ad218e4f335a7b203613'
         owner_id: 54038801
         repo_id: 697422232
-    'dtolnay/rust-toolchain@stable':
-        ref: 'stable'
-        commit: 'sha1-b725eda525362e7cf34af9a7243cac1e3f01a7ec'
-        owner_id: 1940490
-        repo_id: 260749683
     'hexium310/workflows@master':
         ref: 'master'
         commit: 'sha1-2ad2bfd657ce28473b96cf2e463bd1547f28fd16'
