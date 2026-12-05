@@ -8,7 +8,7 @@ workflows:
         - 'hexium310/workflows@master'
     '.github/workflows/cd.yml':
         - 'actions/checkout@v7.0.1'
-        - 'softprops/action-gh-release@v3.0.4'
+        - 'softprops/action-gh-release@v3.0.5'
         - 'swatinem/rust-cache@v2.9.3'
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
@@ -50,9 +50,9 @@ dependencies:
         commit: 'sha1-87e08e0c289f2654fe702b0aaf88c2f1027a3e57'
         owner_id: 23310673
         repo_id: 438764573
-    'softprops/action-gh-release@v3.0.4':
-        ref: 'v3.0.4'
-        commit: 'sha1-8a0cd651e5b2365bd640854a3fa5dfc70e4875f3'
+    'softprops/action-gh-release@v3.0.5':
+        ref: 'v3.0.5'
+        commit: 'sha1-88b783939ccdbabad21b9a37510aed7fad5f2e60'
         owner_id: 2242
         repo_id: 204253808
     'swatinem/rust-cache@v2.9.3':
