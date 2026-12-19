@@ -158,10 +158,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workers-types@npm:^5.20261208.1":
-  version: 5.20261209.1
-  resolution: "@cloudflare/workers-types@npm:5.20261209.1"
-  checksum: 10c0/b7542d443737044604002a8840c235ff7ca34a4f0adc941fd1fff3b251bc3bf2ac280d34c0922936a315d060ce4d39ca4635093f68e52bd64d45a8a642a4f950
+"@cloudflare/workers-types@npm:^5.20261214.1":
+  version: 5.20261216.1
+  resolution: "@cloudflare/workers-types@npm:5.20261216.1"
+  checksum: 10c0/ca37344b3a67310c6ffb36288ee0b49486c25ee8cc8109a97c54d23ae8e8e4083691e7cd087fbc5a92a809cd62ad068a1166cf598368e78e6af012465b6f866f
   languageName: node
   linkType: hard
 
@@ -873,7 +873,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "api@workspace:api"
   dependencies:
-    "@cloudflare/workers-types": "npm:^5.20261208.1"
+    "@cloudflare/workers-types": "npm:^5.20261214.1"
     "@cloudflare/workers-wasi": "npm:^0.0.5"
     http-problem-details: "npm:^0.1.7"
     kanatrans-wasm: "workspace:^"
